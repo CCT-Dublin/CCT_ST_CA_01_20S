@@ -1,3 +1,4 @@
+imblearn
 numpy==2.5.3
 pandas==3.0.6
 xgboost==3.4.1
