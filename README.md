@@ -14,6 +14,15 @@ The project focuses on Exploratory Data Analysis (EDA), data quality assessment,
 - Visualize patterns and relationships between variables.
 - Prepare the data for future machine learning classification models.
 
+## 🗓 Delivery phase
+
+- CCT_ST_CA_01_20S
+    - 2026-10-25
+- CCT_ST_CA_02_20S
+    - 2026-12-13
+- CCT_ST_CA_03_20S
+    - To be confirmed
+
 ## 🛠️ Technologies
 
 - Python
@@ -22,6 +31,8 @@ The project focuses on Exploratory Data Analysis (EDA), data quality assessment,
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- scipy
+- imblearn
 - Jupyter lab
 
 ## 📊 Dataset
@@ -44,4 +55,4 @@ Dataset labels are not independent proof of criminal activity. The analysis is i
 
 | Versão Do Document |        Editor      |    Data    |  Percentage Complete  |
 |        :---:       |        :---:       |    :---:   |         :---:         |
-|        1.0.5       | Matheus S. Silva   | 2026-10-24 |          95%          |
+|        2.0.0       | Matheus S. Silva   | 2026-12-29 |          95%          |
