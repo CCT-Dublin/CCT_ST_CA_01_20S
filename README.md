@@ -15,13 +15,12 @@ The project focuses on Exploratory Data Analysis (EDA), data quality assessment,
 - Prepare the data for future machine learning classification models.
 
 ## 🗓 Delivery phase
+| Assignment | Weighting | Description |
+|---|---:|---|
+| **CA1 – Strategic Thinking** | 20% | First continuous assessment Problem Definition,Literature Review, GitHub Setup. |
+| **CA2 – Strategic Thinking** | 20% | Second continuous assessment 1. Loading and Understanding the Data, 2. Exploratory Data Analysis (EDA), 3. Data Cleaning and Transformation. |
+| **CA3 – Strategic Thinking** | 60% | Third.. To be confirmed. |
 
-- CCT_ST_CA_01_20S
-    - 2026-10-25
-- CCT_ST_CA_02_20S
-    - 2026-12-13
-- CCT_ST_CA_03_20S
-    - To be confirmed
 
 ## 🛠️ Technologies
 
@@ -41,13 +40,41 @@ The project focuses on Exploratory Data Analysis (EDA), data quality assessment,
 
 The dataset contains Bitcoin transaction-related features and labels identifying addresses associated with ransomware categories or classified as `white`.
 
-## 🚀 Project Status
+## 🎓 Academic Information
 
-The project currently focuses on exploratory data analysis and data preparation. Machine learning model development and evaluation are planned for future stages.
+| Field | Details |
+|---|---|
+| Institution | CCT College Dublin |
+| Programme | Higher Diploma in Science in Data Analytics for Business |
+| Module | HDSDAB Sep26 FT | Strategic Thinking |
+| Academic Year | 2026 |
+| Assignments | CA1 (20%) and CA2 (20%) |
+| Assignment Type | Individual |
 
-## ⚠️ Disclaimer
 
-Dataset labels are not independent proof of criminal activity. The analysis is intended for educational and research purposes.
+
+
+## 📖 Documentation and Academic References
+
+Each assignment includes its own documentation, supporting materials, and academic references.
+
+Referencing follows the Harvard referencing style, in accordance with the academic requirements of CCT College Dublin.
+
+## ⚠️ Academic Integrity
+
+These projects are individual academic assignments. All implementations, analyses, statistical evaluations, and interpretations are reviewed and verified by the student.
+
+Permitted use of generative AI tools is documented in accordance with the college's academic integrity and AI declaration requirements.
+
+---
+
+**Author:** Matheus S. Silva
+
+**E-mail:** 2026438@student.cct.ie
+
+**Institution:** CCT College Dublin
+
+**Module:** Statistical Techniques for Data Analysis
 
 
 
@@ -55,4 +82,4 @@ Dataset labels are not independent proof of criminal activity. The analysis is i
 
 | Versão Do Document |        Editor      |    Data    |  Percentage Complete  |
 |        :---:       |        :---:       |    :---:   |         :---:         |
-|        2.0.0       | Matheus S. Silva   | 2026-12-29 |          95%          |
+|        2.2.0       | Matheus S. Silva   | 2026-12-29 |          95%          |
